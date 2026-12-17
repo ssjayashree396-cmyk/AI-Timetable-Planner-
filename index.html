@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Medical Report Explainer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h2>🏥 MedExplain AI</h2>
+    <p>Understand Your Medical Reports Easily</p>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <h1>AI Medical Report Explainer</h1>
+        <p>Upload your medical report and understand your results in simple English.</p>
+    </section>
+
+    <section class="upload-box">
+        <h2>Upload Medical Report</h2>
+
+        <form id="uploadForm">
+            <input type="file" id="reportFile"
+                   accept=".pdf,.png,.jpg,.jpeg" required>
+
+            <button type="submit" id="analyzeBtn">
+                Analyze Report
+            </button>
+        </form>
+
+        <p id="status"></p>
+    </section>
+
+    <section class="result-box">
+        <h2>Medical Report Analysis</h2>
+        <div id="result">
+            <p>Your report explanation will appear here.</p>
+        </div>
+    </section>
+
+    <section class="chat-box">
+        <h2>AI Medical Assistant</h2>
+
+        <div id="chatMessages">
+            <p class="bot">Hello! Ask me about your medical report.</p>
+        </div>
+
+        <div class="chat-input">
+            <input type="text" id="question"
+                   placeholder="Ask your question...">
+
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>MedExplain AI | Educational information only. Not a medical diagnosis.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

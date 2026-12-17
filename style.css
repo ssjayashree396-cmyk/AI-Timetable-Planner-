@@ -1,0 +1,142 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f6fc;
+    color: #26344a;
+}
+
+header {
+    background: #1265a8;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+header h2 {
+    margin-bottom: 8px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.welcome {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    color: #1265a8;
+    margin-bottom: 12px;
+}
+
+.upload-box,
+.result-box,
+.chat-box {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+    margin-bottom: 18px;
+    color: #1265a8;
+}
+
+input[type="file"] {
+    display: block;
+    margin: 20px 0;
+}
+
+button {
+    background: #1265a8;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #084b82;
+}
+
+#status {
+    margin-top: 15px;
+}
+
+.result-box {
+    min-height: 150px;
+}
+
+.result-item {
+    padding: 12px;
+    margin: 10px 0;
+    background: #f2f6fc;
+    border-radius: 6px;
+}
+
+.normal {
+    color: green;
+    font-weight: bold;
+}
+
+.high {
+    color: #d97706;
+    font-weight: bold;
+}
+
+.low {
+    color: #d97706;
+    font-weight: bold;
+}
+
+.chat-box {
+    min-height: 250px;
+}
+
+#chatMessages {
+    min-height: 100px;
+    margin-bottom: 15px;
+}
+
+.bot, .user {
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+    background: #eef4fa;
+}
+
+.user {
+    background: #dceeff;
+    text-align: right;
+}
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+footer {
+    text-align: center;
+    background: #1265a8;
+    color: white;
+    padding: 20px;
+}
